@@ -1,0 +1,7 @@
+langgraph>=0.2
+langchain-core>=0.3
+langchain-google-genai>=2.0
+chromadb>=0.5
+sentence-transformers>=3.0
+tzdata
+streamlit>=1.40   # bonus: UI
